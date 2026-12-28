@@ -1,5 +1,5 @@
 ---
-title: [설계의 기본] - 헥사고날, DDD
+title: "[설계의 기본] - 헥사고날, DDD"
 date: 2026-03-11 17:31:52 +0900
 categories: [자바, 클로드, F-lab]  # 예: [개발, Python]
 tags: [자바, 설계]        # 예: [python, tutorial]

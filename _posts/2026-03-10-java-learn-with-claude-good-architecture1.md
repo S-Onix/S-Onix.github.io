@@ -1,5 +1,5 @@
 ---
-title: [설계의 기본] - SOLID 원칙 완벽 정리
+title: "[설계의 기본] - SOLID 원칙 완벽 정리"
 date: 2026-03-10 17:36:08 +0900
 categories: [자바, 클로드, F-lab]  # 예: [개발, Python]
 tags: [자바, 설계]        # 예: [python, tutorial]
