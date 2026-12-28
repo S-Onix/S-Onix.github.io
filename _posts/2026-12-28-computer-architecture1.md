@@ -4,6 +4,7 @@ date: 2026-12-28 22:27:56 +0900
 categories: [CS, 컴퓨터구조]
 tags: [자바, JVM, 컴퓨터구조, 캐시]
 mermaid: true
+published: false
 ---
 
 ## 📌 소개
